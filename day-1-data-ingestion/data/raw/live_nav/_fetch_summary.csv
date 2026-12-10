@@ -1,0 +1,7 @@
+scheme_code,assignment_label,live_api_scheme_name,live_api_fund_house,matches_assignment_label,rows_fetched,verification_method
+125497,HDFC Top 100 Direct,SBI Small Cap Fund - Direct Plan - Growth,SBI Mutual Fund,False,10,live web_fetch (sample - full history available via live_nav_fetch.py with internet access)
+119551,SBI Bluechip,Aditya Birla Sun Life Banking & PSU Debt Fund - DIRECT - IDCW,Aditya Birla Sun Life Mutual Fund,False,10,live web_fetch (sample)
+120503,ICICI Bluechip,Axis ELSS Tax Saver Fund - Direct Plan - Growth Option,Axis Mutual Fund,False,10,live web_fetch (sample)
+118632,Nippon Large Cap,NOT VERIFIED THIS SESSION,NOT VERIFIED THIS SESSION,UNKNOWN,0,not fetched - run live_nav_fetch.py to verify
+119092,Axis Bluechip,NOT VERIFIED THIS SESSION,NOT VERIFIED THIS SESSION,UNKNOWN,0,not fetched - run live_nav_fetch.py to verify
+120841,Kotak Bluechip,NOT VERIFIED THIS SESSION,NOT VERIFIED THIS SESSION,UNKNOWN,0,not fetched - run live_nav_fetch.py to verify
