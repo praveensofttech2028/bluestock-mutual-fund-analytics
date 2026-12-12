@@ -1,0 +1,44 @@
+======================================================================
+CLEANING: 02_nav_history.csv
+======================================================================
+Duplicates removed: 0
+Invalid NAV values (<=0) found: 0
+Rows before forward-fill (trading days only): 46000
+Rows after forward-fill (full calendar days): 64320
+Calendar days added via forward-fill: 18320
+Remaining invalid/null NAV after cleaning: 0
+Saved: data/processed/02_nav_history_clean.csv (64320 rows)
+
+======================================================================
+CLEANING: 08_investor_transactions.csv
+======================================================================
+Duplicates removed: 0
+transaction_type values after standardisation: ['Lumpsum', 'Redemption', 'SIP']
+Rows with non-standard transaction_type after mapping: 0
+Invalid amount_inr values (<=0) found: 0
+Transaction dates that failed to parse: 0
+kyc_status values found: ['Pending', 'Verified']
+Rows with kyc_status outside {Verified, Pending, Rejected}: 0
+Saved: data/processed/08_investor_transactions_clean.csv (32778 rows)
+
+======================================================================
+CLEANING: 07_scheme_performance.csv
+======================================================================
+Duplicates removed: 0
+All 12 numeric columns validated (non-numeric values would be coerced to NaN and flagged above).
+expense_ratio_pct range in data: 0.55% - 1.64%
+Funds with expense_ratio outside [0.1%, 2.5%]: 0
+Saved: data/processed/07_scheme_performance_clean.csv (40 rows)
+
+======================================================================
+CLEANING: remaining 7 files (dedupe + basic normalisation)
+======================================================================
+01_fund_master.csv: 40 -> 40 rows (dedup: 0) -> saved 01_fund_master_clean.csv
+03_aum_by_fund_house.csv: 90 -> 90 rows (dedup: 0) -> saved 03_aum_by_fund_house_clean.csv
+04_monthly_sip_inflows.csv: 48 -> 48 rows (dedup: 0) -> saved 04_monthly_sip_inflows_clean.csv
+05_category_inflows.csv: 144 -> 144 rows (dedup: 0) -> saved 05_category_inflows_clean.csv
+06_industry_folio_count.csv: 21 -> 21 rows (dedup: 0) -> saved 06_industry_folio_count_clean.csv
+09_portfolio_holdings.csv: 322 -> 322 rows (dedup: 0) -> saved 09_portfolio_holdings_clean.csv
+10_benchmark_indices.csv: 8050 -> 8050 rows (dedup: 0) -> saved 10_benchmark_indices_clean.csv
+
+All 10 cleaned CSVs saved to data/processed/
